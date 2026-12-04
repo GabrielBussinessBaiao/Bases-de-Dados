@@ -1,0 +1,16 @@
+Caros alunos,
+
+O anteprojeto está bem encaminhado e apresenta uma base conceptual globalmente funcional.
+
+Foram identificados alguns problemas que devem ser revistos antes da implementação:
+1. Diagrama de classes: Na imagem entregue, várias linhas cruzam-se e passam por trás de outras classes (como Livro, Avaliacao e DetalheVenda), tornando algumas associações difíceis de ler e visualmente ambíguas. Esta parte deve ser melhorado no trabalho final.
+
+2. Modelo relacional: As chaves estrangeiras não indicam a tabela de destino, tal como indicado nas aulas. Deve retificar esta situação.
+
+3. Normalização: A secção de normalização está demasiado genérica.
+
+4. Aspetos formais: O relatório foi entregue em .docx e faltam os números de aluno, índice e bibliografia. Algo a retificar no trabalho final.
+
+Importa ainda referir que o trabalho apresenta algumas opções de modelação e planeamento da base de dados com um nível de complexidade e sofisticação superior ao que foi abordado nas aulas. Embora estas soluções possam ser tecnicamente válidas, pressupõem conhecimentos mais aprofundados, pelo que se espera que, durante a discussão do trabalho, todos os elementos do grupo sejam capazes de explicar e justificar detalhadamente as opções adotadas, demonstrando que compreendem os conceitos envolvidos, as decisões tomadas e o funcionamento da base de dados desenvolvida.
+
+Após estas retificações, o trabalho está em condições de avançar para a implementação da base de dados.

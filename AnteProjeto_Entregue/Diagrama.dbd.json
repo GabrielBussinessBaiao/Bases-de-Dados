@@ -1,0 +1,1236 @@
+{
+  "version": 1,
+  "name": "Livraria Online — Diagrama Corrigido",
+  "notation": "uml",
+  "showTypes": false,
+  "nodes": [
+    {
+      "id": "e_mwkt1e77_6vx",
+      "kind": "entity",
+      "x": 680,
+      "y": 400,
+      "name": "Livro",
+      "color": "#ffffff",
+      "attrs": [
+        {
+          "id": "a_mwkt1e77_79x",
+          "name": "id_livro",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkt1q6f_8hq",
+          "name": "titulo",
+          "type": "VARCHAR(255)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkt1wub_924",
+          "name": "sinopse",
+          "type": "TEXT",
+          "pk": false,
+          "required": false,
+          "unique": false
+        },
+        {
+          "id": "a_mwkt23me_a4j",
+          "name": "imagem_capa",
+          "type": "VARCHAR(255)",
+          "pk": false,
+          "required": false,
+          "unique": false
+        },
+        {
+          "id": "a_mwkt270e_b90",
+          "name": "data_publicacao",
+          "type": "DATE",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkt2cah_c50",
+          "name": "isbn",
+          "type": "VARCHAR(50)",
+          "pk": false,
+          "required": true,
+          "unique": true
+        },
+        {
+          "id": "a_mwkt2fz8_dwe",
+          "name": "edicao",
+          "type": "VARCHAR(50)",
+          "pk": false,
+          "required": false,
+          "unique": false
+        },
+        {
+          "id": "a_mwkt2ill_emm",
+          "name": "faixa_etaria",
+          "type": "VARCHAR(50)",
+          "pk": false,
+          "required": false,
+          "unique": false
+        },
+        {
+          "id": "a_mwkt2m2b_f7u",
+          "name": "preco_sem_iva",
+          "type": "DECIMAL(10,2)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkt2q5r_gcx",
+          "name": "formato",
+          "type": "VARCHAR(50)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkt9p47_tfy",
+          "name": "idioma",
+          "type": "VARCHAR(50)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        }
+      ]
+    },
+    {
+      "id": "e_mwkt593x_hvx",
+      "kind": "entity",
+      "x": 340,
+      "y": 0,
+      "name": "Editora",
+      "color": "#ffffff",
+      "attrs": [
+        {
+          "id": "a_mwkt593x_its",
+          "name": "id_editora",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkt5tof_jtg",
+          "name": "designacao",
+          "type": "VARCHAR(150)",
+          "pk": false,
+          "required": true,
+          "unique": true
+        },
+        {
+          "id": "a_mwkt66dp_krl",
+          "name": "morada",
+          "type": "VARCHAR(255)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkt68zv_l56",
+          "name": "codigo_postal",
+          "type": "VARCHAR(20)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkt6d9s_m7t",
+          "name": "localidade",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkt6g7o_nhv",
+          "name": "pais",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        }
+      ]
+    },
+    {
+      "id": "e_mwkt8mib_pwn",
+      "kind": "entity",
+      "x": 680,
+      "y": 0,
+      "name": "Autor",
+      "color": "#ffffff",
+      "attrs": [
+        {
+          "id": "a_mwkt8mib_qke",
+          "name": "id_autor",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkt8u7s_rqp",
+          "name": "nome",
+          "type": "VARCHAR(150)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        }
+      ]
+    },
+    {
+      "id": "e_mwktav0d_u10",
+      "kind": "entity",
+      "x": 1020,
+      "y": 0,
+      "name": "Genero",
+      "color": "#ffffff",
+      "attrs": [
+        {
+          "id": "a_mwktav0d_vv7",
+          "name": "id_genero",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwktb1rr_w7l",
+          "name": "designacao",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "required": true,
+          "unique": true
+        }
+      ]
+    },
+    {
+      "id": "e_mwkthvn2_yub",
+      "kind": "entity",
+      "x": 1020,
+      "y": 400,
+      "name": "LivroFisico",
+      "color": "#ffffff",
+      "attrs": [
+        {
+          "id": "a_mwkthvn2_z5u",
+          "name": "id_livro",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkti4qn_10zp",
+          "name": "numero_paginas",
+          "type": "INT",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkti8qe_11d8",
+          "name": "tipo_capa",
+          "type": "VARCHAR(30)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwktibsr_12ig",
+          "name": "stock",
+          "type": "INT",
+          "pk": false,
+          "required": true,
+          "unique": false
+        }
+      ]
+    },
+    {
+      "id": "e_mwktifkf_13gi",
+      "kind": "entity",
+      "x": 1020,
+      "y": 850,
+      "name": "Ebook",
+      "color": "#ffffff",
+      "attrs": [
+        {
+          "id": "a_mwktifkf_14wb",
+          "name": "id_livro",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwktintm_15qw",
+          "name": "numero_paginas",
+          "type": "INT",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_fix_ebook_fmt",
+          "name": "formato_ficheiro",
+          "type": "VARCHAR(20)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        }
+      ]
+    },
+    {
+      "id": "e_mwktj4v6_17l1",
+      "kind": "entity",
+      "x": 1020,
+      "y": 1300,
+      "name": "Audiolivro",
+      "color": "#ffffff",
+      "attrs": [
+        {
+          "id": "a_mwktj4v6_18nd",
+          "name": "id_livro",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwktjduo_19hs",
+          "name": "duracao_minutos",
+          "type": "INT",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_fix_audio_narr",
+          "name": "narrador",
+          "type": "VARCHAR(150)",
+          "pk": false,
+          "required": false,
+          "unique": false
+        }
+      ]
+    },
+    {
+      "id": "e_mwktqqb3_1fw",
+      "kind": "entity",
+      "x": 0,
+      "y": 850,
+      "name": "Cliente",
+      "attrs": [
+        {
+          "id": "a_mwktqqb3_2cu",
+          "name": "id_cliente",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwktqx4b_3m7",
+          "name": "nome",
+          "type": "VARCHAR(150)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwktqz6s_4lz",
+          "name": "nif",
+          "type": "VARCHAR(9)",
+          "pk": false,
+          "required": true,
+          "unique": true
+        },
+        {
+          "id": "a_mwktr1a0_5mu",
+          "name": "morada",
+          "type": "VARCHAR(255)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwktr4qj_6tf",
+          "name": "codigo_postal",
+          "type": "VARCHAR(20)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwktr7x8_77u",
+          "name": "localidade",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwktrcp2_8w1",
+          "name": "pais",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwktrexk_9e3",
+          "name": "data_nascimento",
+          "type": "DATE",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwktrj7y_a7f",
+          "name": "metodo_pagamento",
+          "type": "VARCHAR(30)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        }
+      ],
+      "color": "#ffffff"
+    },
+    {
+      "id": "e_mwktu81f_bvg",
+      "kind": "entity",
+      "x": 0,
+      "y": 1300,
+      "name": "ContactoCliente",
+      "attrs": [
+        {
+          "id": "a_mwktu81f_czg",
+          "name": "id_contacto",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwktumsv_dy0",
+          "name": "tipo_contacto",
+          "type": "VARCHAR(20)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkturkb_ei0",
+          "name": "valor_contacto",
+          "type": "VARCHAR(150)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        }
+      ],
+      "color": "#ffffff"
+    },
+    {
+      "id": "e_mwktxur7_hbp",
+      "kind": "entity",
+      "x": 340,
+      "y": 1300,
+      "name": "Venda",
+      "attrs": [
+        {
+          "id": "a_mwktxur7_i9x",
+          "name": "id_venda",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkty0qy_jjf",
+          "name": "data_venda",
+          "type": "DATETIME",
+          "pk": false,
+          "required": true,
+          "unique": false
+        }
+      ],
+      "color": "#ffffff"
+    },
+    {
+      "id": "e_mwktyyhz_lgu",
+      "kind": "entity",
+      "x": 680,
+      "y": 850,
+      "name": "DetalheVenda",
+      "attrs": [
+        {
+          "id": "a_mwktyyhz_mk7",
+          "name": "id_detalhe",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwktz6x5_nb2",
+          "name": "quantidade",
+          "type": "INT",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwktz9t3_oiu",
+          "name": "valor_unitario",
+          "type": "DECIMAL(10,2)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwktze1j_pmt",
+          "name": "desconto",
+          "type": "DECIMAL(5,2)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        }
+      ],
+      "color": "#ffffff"
+    },
+    {
+      "id": "e_mwku2sw5_sus",
+      "kind": "entity",
+      "x": 680,
+      "y": 1300,
+      "name": "Entrega",
+      "attrs": [
+        {
+          "id": "a_mwku2sw5_tcd",
+          "name": "id_entrega",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwku2xvd_u96",
+          "name": "metodo_entrega",
+          "type": "VARCHAR(20)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwku31d8_vmz",
+          "name": "codigo_rastreio",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "required": false,
+          "unique": false
+        },
+        {
+          "id": "a_mwku354s_wf5",
+          "name": "data_prevista",
+          "type": "DATE",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwku38hn_xbo",
+          "name": "estado_entrega",
+          "type": "VARCHAR(50)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        }
+      ],
+      "color": "#ffffff"
+    },
+    {
+      "id": "e_mwku5jfg_z3l",
+      "kind": "entity",
+      "x": 340,
+      "y": 400,
+      "name": "PlanoSubscricao",
+      "attrs": [
+        {
+          "id": "a_mwku5jfg_10rn",
+          "name": "id_plano",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwku5vpp_11lj",
+          "name": "designacao",
+          "type": "VARCHAR(150)",
+          "pk": false,
+          "required": true,
+          "unique": true
+        },
+        {
+          "id": "a_mwku5z4c_12sb",
+          "name": "periodicidade",
+          "type": "VARCHAR(20)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwku63m2_13h1",
+          "name": "valor",
+          "type": "DECIMAL(10,2)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwku65ra_1464",
+          "name": "duracao_dias",
+          "type": "INT",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwku6elj_158d",
+          "name": "tipo_conteudo",
+          "type": "VARCHAR(50)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        }
+      ],
+      "color": "#ffffff"
+    },
+    {
+      "id": "e_mwku8oot_17uf",
+      "kind": "entity",
+      "x": 0,
+      "y": 400,
+      "name": "Subscricao",
+      "attrs": [
+        {
+          "id": "a_mwku8oot_18a4",
+          "name": "id_subscricao",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwku8yhy_19bg",
+          "name": "data_subscricao",
+          "type": "DATE",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwku94cf_1ame",
+          "name": "valor_pago",
+          "type": "DECIMAL(10,2)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwku96tw_1byz",
+          "name": "estado",
+          "type": "VARCHAR(30)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_fix_subs_fim",
+          "name": "data_fim",
+          "type": "DATE",
+          "pk": false,
+          "required": true,
+          "unique": false
+        }
+      ],
+      "color": "#ffffff"
+    },
+    {
+      "id": "e_mwkuatfp_1eji",
+      "kind": "entity",
+      "x": 340,
+      "y": 850,
+      "name": "Avaliacao",
+      "attrs": [
+        {
+          "id": "a_mwkuatfp_1flk",
+          "name": "id_avaliacao",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkub40b_1gaj",
+          "name": "classificacao",
+          "type": "INT",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkub8g1_1hsg",
+          "name": "comentario",
+          "type": "TEXT",
+          "pk": false,
+          "required": false,
+          "unique": false
+        },
+        {
+          "id": "a_mwkubc8i_1img",
+          "name": "data_avaliacao",
+          "type": "DATE",
+          "pk": false,
+          "required": true,
+          "unique": false
+        }
+      ],
+      "color": "#ffffff"
+    },
+    {
+      "id": "e_mwkudxrh_1lyi",
+      "kind": "entity",
+      "x": 340,
+      "y": 1750,
+      "name": "Colaborador",
+      "attrs": [
+        {
+          "id": "a_mwkudxrh_1m6k",
+          "name": "id_colaborador",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkue5yp_1nci",
+          "name": "nome",
+          "type": "VARCHAR(150)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkue7qz_1ovi",
+          "name": "morada",
+          "type": "VARCHAR(255)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkuec6t_1pjy",
+          "name": "codigo_postal",
+          "type": "VARCHAR(20)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkuefcf_1q5n",
+          "name": "localidade",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkuehnp_1r6j",
+          "name": "pais",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        }
+      ],
+      "color": "#ffffff"
+    },
+    {
+      "id": "e_mwkuer4f_1s1t",
+      "kind": "entity",
+      "x": 680,
+      "y": 1750,
+      "name": "Instalacao",
+      "attrs": [
+        {
+          "id": "a_mwkuer4f_1tfz",
+          "name": "id_instalacao",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkueyue_1uxo",
+          "name": "designacao",
+          "type": "VARCHAR(150)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkuf19n_1vql",
+          "name": "tipo",
+          "type": "VARCHAR(50)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkuf3nr_1w9x",
+          "name": "localidade",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        }
+      ],
+      "color": "#ffffff"
+    },
+    {
+      "id": "e_mwkuk7z8_1zzh",
+      "kind": "entity",
+      "x": 680,
+      "y": 2150,
+      "name": "CategoriaProfissional",
+      "attrs": [
+        {
+          "id": "a_mwkuk7z8_20f4",
+          "name": "id_categoria",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkukiqk_211z",
+          "name": "designacao",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "required": true,
+          "unique": true
+        },
+        {
+          "id": "a_mwkuklhj_22pf",
+          "name": "salario",
+          "type": "DECIMAL(10,2)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        }
+      ],
+      "color": "#ffffff"
+    },
+    {
+      "id": "e_mwkul4ny_23g9",
+      "kind": "entity",
+      "x": 340,
+      "y": 2150,
+      "name": "HistoricoCategoria",
+      "attrs": [
+        {
+          "id": "a_mwkul4ny_244p",
+          "name": "id_historico",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkulc5p_25v7",
+          "name": "data_ingresso",
+          "type": "DATE",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkulfa7_26r4",
+          "name": "data_saida",
+          "type": "DATE",
+          "pk": false,
+          "required": false,
+          "unique": false
+        }
+      ],
+      "color": "#ffffff"
+    },
+    {
+      "id": "e_mwkusrhf_296m",
+      "kind": "entity",
+      "x": 0,
+      "y": 1750,
+      "name": "ContactoColaborador",
+      "attrs": [
+        {
+          "id": "a_mwkusrhf_2ad5",
+          "name": "id_contacto",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkut15y_2b11",
+          "name": "tipo_contacto",
+          "type": "VARCHAR(20)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkut52e_2cbu",
+          "name": "valor_contacto",
+          "type": "VARCHAR(150)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        }
+      ],
+      "color": "#ffffff"
+    },
+    {
+      "id": "e_mwkuux01_2esr",
+      "kind": "entity",
+      "x": 0,
+      "y": 0,
+      "name": "ContactoEditora",
+      "attrs": [
+        {
+          "id": "a_mwkuux01_2fy9",
+          "name": "id_contacto",
+          "type": "INT",
+          "pk": true,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkuv680_2gcx",
+          "name": "tipo_contacto",
+          "type": "VARCHAR(20)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        },
+        {
+          "id": "a_mwkuv9cp_2hcb",
+          "name": "valor_contacto",
+          "type": "VARCHAR(150)",
+          "pk": false,
+          "required": true,
+          "unique": false
+        }
+      ],
+      "color": "#ffffff"
+    }
+  ],
+  "rels": [
+    {
+      "id": "l_mwkt7160_og",
+      "kind": "assoc",
+      "from": "e_mwkt593x_hvx",
+      "to": "e_mwkt1e77_6vx",
+      "name": "Fornece",
+      "multFrom": "1..1",
+      "multTo": "0..*",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_mwkt9hlk_ska",
+      "kind": "assoc",
+      "from": "e_mwkt8mib_pwn",
+      "to": "e_mwkt1e77_6vx",
+      "name": "Escreve",
+      "multFrom": "1..*",
+      "multTo": "0..*",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_mwktc5g4_xtc",
+      "kind": "assoc",
+      "from": "e_mwkt1e77_6vx",
+      "to": "e_mwktav0d_u10",
+      "name": "Pertence",
+      "multFrom": "0..*",
+      "multTo": "1..*",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_mwktko6s_1du0",
+      "kind": "gen",
+      "from": "e_mwkthvn2_yub",
+      "to": "e_mwkt1e77_6vx",
+      "name": "{disjoint, complete}",
+      "multFrom": "1..1",
+      "multTo": "1..1",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.4938884342594329
+    },
+    {
+      "id": "l_mwktkq60_1enk",
+      "kind": "gen",
+      "from": "e_mwktifkf_13gi",
+      "to": "e_mwkt1e77_6vx",
+      "name": "",
+      "multFrom": "1..1",
+      "multTo": "1..1",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_mwktkrxr_1fgm",
+      "kind": "gen",
+      "from": "e_mwktj4v6_17l1",
+      "to": "e_mwkt1e77_6vx",
+      "name": "",
+      "multFrom": "1..1",
+      "multTo": "1..1",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_mwktv5v7_fhj",
+      "kind": "assoc",
+      "from": "e_mwktqqb3_1fw",
+      "to": "e_mwktu81f_bvg",
+      "name": "Possui",
+      "multFrom": "1..1",
+      "multTo": "1..*",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_mwktwjvc_gol",
+      "kind": "assoc",
+      "from": "e_mwktqqb3_1fw",
+      "to": "e_mwktav0d_u10",
+      "name": "Prefere",
+      "multFrom": "0..*",
+      "multTo": "0..*",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_mwktycfv_kfp",
+      "kind": "assoc",
+      "from": "e_mwktqqb3_1fw",
+      "to": "e_mwktxur7_hbp",
+      "name": "Efetua",
+      "multFrom": "1..1",
+      "multTo": "0..*",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_mwktzqgj_q2v",
+      "kind": "assoc",
+      "from": "e_mwktxur7_hbp",
+      "to": "e_mwktyyhz_lgu",
+      "name": "Contem",
+      "multFrom": "1..1",
+      "multTo": "1..*",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_mwku0icp_r4c",
+      "kind": "assoc",
+      "from": "e_mwktyyhz_lgu",
+      "to": "e_mwkt1e77_6vx",
+      "name": "Inclui",
+      "multFrom": "0..*",
+      "multTo": "1..1",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_mwku49v4_ymy",
+      "kind": "assoc",
+      "from": "e_mwktxur7_hbp",
+      "to": "e_mwku2sw5_sus",
+      "name": "Origina",
+      "multFrom": "1..1",
+      "multTo": "0..1",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_mwku9nv3_1cdl",
+      "kind": "assoc",
+      "from": "e_mwktqqb3_1fw",
+      "to": "e_mwku8oot_17uf",
+      "name": "Subscreve",
+      "multFrom": "1..1",
+      "multTo": "0..*",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_mwkua27m_1d4p",
+      "kind": "assoc",
+      "from": "e_mwku5jfg_z3l",
+      "to": "e_mwku8oot_17uf",
+      "name": "Corresponde",
+      "multFrom": "1..1",
+      "multTo": "0..*",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_mwkubjuo_1ju0",
+      "kind": "assoc",
+      "from": "e_mwktqqb3_1fw",
+      "to": "e_mwkuatfp_1eji",
+      "name": "Avalia",
+      "multFrom": "1..1",
+      "multTo": "0..*",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_mwkubx4p_1kp4",
+      "kind": "assoc",
+      "from": "e_mwkuatfp_1eji",
+      "to": "e_mwkt1e77_6vx",
+      "name": "Recebe",
+      "multFrom": "0..*",
+      "multTo": "1..1",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.3262549833780828
+    },
+    {
+      "id": "l_mwkuf9tk_1xew",
+      "kind": "assoc",
+      "from": "e_mwkudxrh_1lyi",
+      "to": "e_mwkuer4f_1s1t",
+      "name": "TrabalhaEm",
+      "multFrom": "0..*",
+      "multTo": "1..1",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_mwkugfcn_1y7h",
+      "kind": "assoc",
+      "from": "e_mwkudxrh_1lyi",
+      "to": "e_mwku2sw5_sus",
+      "name": "Acompanha",
+      "multFrom": "1..1",
+      "multTo": "0..*",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_mwkulzlb_2750",
+      "kind": "assoc",
+      "from": "e_mwkuk7z8_1zzh",
+      "to": "e_mwkul4ny_23g9",
+      "name": "RegistaCategoria",
+      "multFrom": "1..1",
+      "multTo": "0..*",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_mwkum8ux_28dr",
+      "kind": "assoc",
+      "from": "e_mwkul4ny_23g9",
+      "to": "e_mwkudxrh_1lyi",
+      "name": "PossuiHistorico",
+      "multFrom": "1..*",
+      "multTo": "1..1",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_mwkuuk2v_2dtj",
+      "kind": "assoc",
+      "from": "e_mwkusrhf_296m",
+      "to": "e_mwkudxrh_1lyi",
+      "name": "TemContacto",
+      "multFrom": "1..*",
+      "multTo": "1..1",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_mwkuwvbi_2ip8",
+      "kind": "assoc",
+      "from": "e_mwkuux01_2esr",
+      "to": "e_mwkt593x_hvx",
+      "name": "PossuiContacto",
+      "multFrom": "1..*",
+      "multTo": "1..1",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.1570487361070835
+    },
+    {
+      "id": "l_fix_plano_ebook",
+      "kind": "assoc",
+      "from": "e_mwku5jfg_z3l",
+      "to": "e_mwktifkf_13gi",
+      "name": "ContemEbook",
+      "multFrom": "0..*",
+      "multTo": "0..*",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    },
+    {
+      "id": "l_fix_plano_audio",
+      "kind": "assoc",
+      "from": "e_mwku5jfg_z3l",
+      "to": "e_mwktj4v6_17l1",
+      "name": "ContemAudiolivro",
+      "multFrom": "0..*",
+      "multTo": "0..*",
+      "roleFrom": "",
+      "roleTo": "",
+      "t": 0.5
+    }
+  ]
+}
