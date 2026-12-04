@@ -47,7 +47,7 @@ CTeSP em Sistemas e Tecnologias de Informação – Portimão · Ano letivo 2026
 - [ ] Atualizar o índice do Word antes de entregar (botão direito no índice → *Atualizar campo* → *Atualizar o índice inteiro*)
 
 ### Fase 2 – Implementação em MySQL
-- [ ] Criar a base de dados e as 26 tabelas (`CREATE TABLE`) com PK, FK, `NOT NULL`, `UNIQUE` e `CHECK`
+- [X] Criar a base de dados e as 26 tabelas (`CREATE TABLE`) com PK, FK, `NOT NULL`, `UNIQUE` e `CHECK`
 - [ ] Inserir pelo menos 5 registos por tabela (exceto `Instalacao`, que só tem 3 locais)
 - [ ] Criar pelo menos 8 consultas (ver [secção 5](#5-resumo-do-enunciado))
 - [ ] Criar pelo menos 5 views (uma delas é a view dos livros disponíveis para o utilizador `cliente`)
