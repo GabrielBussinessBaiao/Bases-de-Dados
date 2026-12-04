@@ -1,0 +1,30 @@
+Editora (i̲d̲_̲e̲d̲i̲t̲o̲r̲a̲, designacao, morada, codigo_postal, localidade, pais)
+ContactoEditora (i̲d̲_̲c̲o̲n̲t̲a̲c̲t̲o̲, tipo_contacto, valor_contacto, id_editora) id_editora FK Editora
+Autor (i̲d̲_̲a̲u̲t̲o̲r̲, nome)
+Genero (i̲d̲_̲g̲e̲n̲e̲r̲o̲, designacao)
+Livro (i̲d̲_̲l̲i̲v̲r̲o̲, titulo, sinopse, imagem_capa, data_publicacao, isbn, edicao, faixa_etaria, preco_sem_iva, idioma, id_editora) id_editora FK Editora
+LivroFisico (i̲d̲_̲l̲i̲v̲r̲o̲, numero_paginas, tipo_capa, stock) id_livro FK Livro
+Ebook (i̲d̲_̲l̲i̲v̲r̲o̲, numero_paginas, formato_ficheiro) id_livro FK Livro
+Audiolivro (i̲d̲_̲l̲i̲v̲r̲o̲, duracao_minutos, narrador) id_livro FK Livro
+Escreve (i̲d̲_̲a̲u̲t̲o̲r̲, i̲d̲_̲l̲i̲v̲r̲o̲) id_autor FK Autor; id_livro FK Livro
+Pertence (i̲d̲_̲l̲i̲v̲r̲o̲, i̲d̲_̲g̲e̲n̲e̲r̲o̲) id_livro FK Livro; id_genero FK Genero
+
+PlanoSubscricao (i̲d̲_̲p̲l̲a̲n̲o̲, designacao, periodicidade, valor, duracao_dias, tipo_conteudo)
+ContemEbook (i̲d̲_̲p̲l̲a̲n̲o̲, i̲d̲_̲l̲i̲v̲r̲o̲) id_plano FK PlanoSubscricao; id_livro FK Ebook
+ContemAudiolivro (i̲d̲_̲p̲l̲a̲n̲o̲, i̲d̲_̲l̲i̲v̲r̲o̲) id_plano FK PlanoSubscricao; id_livro FK Audiolivro
+
+Cliente (i̲d̲_̲c̲l̲i̲e̲n̲t̲e̲, nome, nif, morada, codigo_postal, localidade, pais, data_nascimento, metodo_pagamento)
+ContactoCliente (i̲d̲_̲c̲o̲n̲t̲a̲c̲t̲o̲, tipo_contacto, valor_contacto, id_cliente) id_cliente FK Cliente
+Prefere (i̲d̲_̲c̲l̲i̲e̲n̲t̲e̲, i̲d̲_̲g̲e̲n̲e̲r̲o̲) id_cliente FK Cliente; id_genero FK Genero
+Subscricao (i̲d̲_̲s̲u̲b̲s̲c̲r̲i̲c̲a̲o̲, data_subscricao, valor_pago, estado, data_fim, id_cliente, id_plano) id_cliente FK Cliente; id_plano FK PlanoSubscricao
+Avaliacao (i̲d̲_̲a̲v̲a̲l̲i̲a̲c̲a̲o̲, classificacao, comentario, data_avaliacao, id_cliente, id_livro) id_cliente FK Cliente; id_livro FK Livro
+
+Venda (i̲d̲_̲v̲e̲n̲d̲a̲, data_venda, id_cliente) id_cliente FK Cliente
+DetalheVenda (i̲d̲_̲d̲e̲t̲a̲l̲h̲e̲, quantidade, valor_unitario, desconto, id_venda, id_livro) id_venda FK Venda; id_livro FK Livro
+Entrega (i̲d̲_̲e̲n̲t̲r̲e̲g̲a̲, metodo_entrega, codigo_rastreio, data_prevista, estado_entrega, id_venda, id_colaborador) id_venda FK Venda; id_colaborador FK Colaborador
+
+Instalacao (i̲d̲_̲i̲n̲s̲t̲a̲l̲a̲c̲a̲o̲, designacao, tipo, localidade)
+Colaborador (i̲d̲_̲c̲o̲l̲a̲b̲o̲r̲a̲d̲o̲r̲, nome, morada, codigo_postal, localidade, pais, id_instalacao) id_instalacao FK Instalacao
+ContactoColaborador (i̲d̲_̲c̲o̲n̲t̲a̲c̲t̲o̲, tipo_contacto, valor_contacto, id_colaborador) id_colaborador FK Colaborador
+CategoriaProfissional (i̲d̲_̲c̲a̲t̲e̲g̲o̲r̲i̲a̲, designacao, salario)
+HistoricoCategoria (i̲d̲_̲h̲i̲s̲t̲o̲r̲i̲c̲o̲, data_ingresso, data_saida, id_colaborador, id_categoria) id_colaborador FK Colaborador; id_categoria FK CategoriaProfissional

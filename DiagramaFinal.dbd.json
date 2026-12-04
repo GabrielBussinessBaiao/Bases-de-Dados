@@ -85,14 +85,6 @@
           "unique": false
         },
         {
-          "id": "a_mwkt2q5r_gcx",
-          "name": "formato",
-          "type": "VARCHAR(50)",
-          "pk": false,
-          "required": true,
-          "unique": false
-        },
-        {
           "id": "a_mwkt9p47_tfy",
           "name": "idioma",
           "type": "VARCHAR(50)",
@@ -221,14 +213,6 @@
       "color": "#ffffff",
       "attrs": [
         {
-          "id": "a_mwkthvn2_z5u",
-          "name": "id_livro",
-          "type": "INT",
-          "pk": true,
-          "required": true,
-          "unique": false
-        },
-        {
           "id": "a_mwkti4qn_10zp",
           "name": "numero_paginas",
           "type": "INT",
@@ -263,14 +247,6 @@
       "color": "#ffffff",
       "attrs": [
         {
-          "id": "a_mwktifkf_14wb",
-          "name": "id_livro",
-          "type": "INT",
-          "pk": true,
-          "required": true,
-          "unique": false
-        },
-        {
           "id": "a_mwktintm_15qw",
           "name": "numero_paginas",
           "type": "INT",
@@ -296,14 +272,6 @@
       "name": "Audiolivro",
       "color": "#ffffff",
       "attrs": [
-        {
-          "id": "a_mwktj4v6_18nd",
-          "name": "id_livro",
-          "type": "INT",
-          "pk": true,
-          "required": true,
-          "unique": false
-        },
         {
           "id": "a_mwktjduo_19hs",
           "name": "duracao_minutos",
@@ -985,7 +953,7 @@
       "kind": "gen",
       "from": "e_mwkthvn2_yub",
       "to": "e_mwkt1e77_6vx",
-      "name": "{disjoint, complete}",
+      "name": "",
       "multFrom": "1..1",
       "multTo": "1..1",
       "roleFrom": "",
